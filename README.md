@@ -1,14 +1,14 @@
-#Finance ME
+# Finance ME
 
-##Project Overview
+## Project Overview
 Finance Me is a Banking Application DevOps Project.
 
-##Services
--Banking
--Funds Management
--Loans
--Debit Cards
--credit Cards
+## Services
+- Banking
+- Funds Management
+- Loans
+- Debit Cards
+- credit Cards
 
 ## Technology Stack
 - Git
